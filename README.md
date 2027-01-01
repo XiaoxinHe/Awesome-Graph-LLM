@@ -57,6 +57,7 @@ Large Language Models (LLMs) have shown remarkable progress in natural language 
 - (*arXiv 2025.02*) Exploring Graph Tasks with Pure LLMs: A Comprehensive Benchmark and Investigation [[paper](https://arxiv.org/abs/2502.18771)][[code](https://github.com/myflashbarry/LLM-benchmarking)]![GitHub Repo stars](https://img.shields.io/github/stars/myflashbarry/LLM-benchmarking?style=social)
 - (JoWS 2025) Knowledge Graphs, Large Language Models, and Hallucinations: An NLP Perspective [[paper](https://www.sciencedirect.com/science/article/pii/S1570826824000301)]
 - (*arXiv 2025.05*) MultiHal: Multilingual Dataset for Knowledge-Graph Grounded Evaluation of LLM Hallucinations [[paper](https://arxiv.org/abs/2505.14101)] [[code](https://github.com/ernlavr/multihal)]
+- (*arXiv 2026.09*) GTA: Graph Theory Agent and Benchmark for Algorithmic Graph Reasoning with LLMs [[paper](https://arxiv.org/abs/2609.12265)] [[code](https://github.com/xzx34/Graph-Theory-Bench)]![GitHub Repo stars](https://img.shields.io/github/stars/xzx34/Graph-Theory-Bench?style=social)
 
 
 ## Prompting
